@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BETAZ FF</title>
+
+<style>
+  :root {
+    --bg1:#06040a;
+    --bg2:#12061b;
+    --cyan:#00eaff;
+    --pink:#ff006a;
+    --purple:#7c3aed;
+    --yellow:#ffd60a;
+    --blue:#00a9ff;
+  }
+
+  body {
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(180deg,var(--bg1),var(--bg2));
+    font-family:Inter, Arial, sans-serif;
+    color:white;
+  }
+
+  /* CARD */
+  .card-wrap {
+    width:100%;
+    max-width:420px;
+    padding:50px 20px 20px;
+    border-radius:18px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.05);
+    box-shadow:0 18px 60px rgba(2,6,23,0.6);
+  }
+
+  /* LOGO (SQUARE) + soft breathing animation */
+  .logo {
+    width:155px;
+    height:155px;
+    object-fit:cover;
+    display:block;
+    margin:15px auto 12px;
+    border-radius:18px;
+    position:relative;
+
+    box-shadow:
+      0 0 14px rgba(0,234,255,0.45),
+      0 0 28px rgba(0,234,255,0.25);
+
+    animation:softBreath 3s ease-in-out infinite;
+  }
+
+  /* outer glow ring */
+  .logo::after {
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:180px;
+    height:180px;
+    transform:translate(-50%,-50%);
+    border-radius:22px;
+
+    border:2px solid rgba(0,234,255,0.45);
+    box-shadow:
+      0 0 15px rgba(0,234,255,0.45),
+      0 0 25px rgba(0,234,255,0.25);
+
+    animation:ringBreath 4s ease-in-out infinite;
+  }
+
+  /* SOFT BREATH ANIMATION */
+  @keyframes softBreath {
+    0% { transform:scale(1); }
+    50% { transform:scale(1.03); }
+    100% { transform:scale(1); }
+  }
+
+  @keyframes ringBreath {
+    0% { opacity:0.8; transform:translate(-50%,-50%) scale(1); }
+    50% { opacity:1; transform:translate(-50%,-50%) scale(1.04); }
+    100% { opacity:0.8; transform:translate(-50%,-50%) scale(1); }
+  }
+
+  h2 {
+    font-size:26px;
+    color:var(--cyan);
+    text-align:center;
+  }
+
+  .redirect-box {
+    padding:18px;
+    background:rgba(255,255,255,0.04);
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.07);
+  }
+
+  /* MAIN BUTTON – SOFT BREATH EFFECT */
+  .btn {
+    width:100%;
+    padding:14px;
+    margin-top:14px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    background:linear-gradient(90deg,var(--pink),var(--purple));
+    color:white;
+    font-weight:800;
+    font-size:15px;
+    text-align:center;
+
+    box-shadow:
+      0 0 8px rgba(124,58,237,0.35),
+      0 0 18px rgba(255,0,140,0.25);
+
+    animation:btnBreath 3s ease-in-out infinite;
+  }
+
+  @keyframes btnBreath {
+    0% { transform:scale(1); box-shadow:0 0 10px rgba(124,58,237,0.3); }
+    50% { transform:scale(1.03); box-shadow:0 0 20px rgba(255,0,140,0.35); }
+    100% { transform:scale(1); box-shadow:0 0 10px rgba(124,58,237,0.3); }
+  }
+
+  .btn:hover {
+    transform:scale(1.05);
+  }
+
+  /* SUB BUTTON */
+  .sub-btn {
+    width:70%;
+    display:block;
+    margin:10px auto;
+    padding:10px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:900;
+    color:#000;
+    background:linear-gradient(90deg,var(--yellow),var(--blue));
+
+    box-shadow:0 0 12px rgba(255,214,10,0.35);
+
+    animation:subBreath 3s ease-in-out infinite;
+  }
+
+  @keyframes subBreath {
+    0% { transform:scale(1); }
+    50% { transform:scale(1.04); }
+    100% { transform:scale(1); }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card-wrap">
+
+  <img src="https://i.postimg.cc/G2NwWcrC/betaz.jpg" class="logo">
+
+  <h2>BETAZ FF</h2>
+
+  <div class="redirect-box">
+
+    <button class="btn" onclick="location.href='https://www.realmaster.in/'">TOURNAMENT APP</button>
+    <a class="sub-btn" href="https://www.realmaster.in/">DOWNLOAD</a>
+
+    <button class="btn" onclick="location.href='https://go.neomobix.site/click/track?offer_id=8&ad_id=ga152108'">HEADSHOT BOOSTER</button>
+    <a class="sub-btn" href="https://go.neomobix.site/click/track?offer_id=8&ad_id=ga152108">DOWNLOAD</a>
+
+    <button class="btn" onclick="location.href='https://go.neomobix.site/click/track?offer_id=8&ad_id=ga152108'">PAID SENSI</button>
+    <a class="sub-btn" href="https://go.neomobix.site/click/track?offer_id=8&ad_id=ga152108">DOWNLOAD</a>
+
+    <button class="btn" onclick="location.href='https://go.neomobix.site/click/track?offer_id=8&ad_id=ga152108'">HEADSHOT APK</button>
+    <a class="sub-btn" href="https://go.neomobix.site/click/track?offer_id=8&ad_id=ga152108">DOWNLOAD</a>
+
+    <button class="btn" onclick="location.href='https://polite-biscuit-f1af1b.netlify.app/'">FREE EMOTES</button>
+    <a class="sub-btn" href="https://polite-biscuit-f1af1b.netlify.app/">CLAIM</a>
+
+    <button class="btn" onclick="location.href='https://lucky-gumdrop-584625.netlify.app/'">FF HACKER</button>
+    <a class="sub-btn" href="https://lucky-gumdrop-584625.netlify.app/">REPORT</a>
+
+  </div>
+</div>
+
+</body>
+</html>
